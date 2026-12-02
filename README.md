@@ -1,70 +1,59 @@
-# Hi, I'm Wang Bing 👋
-**Distributed Systems Architect · Fintech & Enterprise Software Expert · AI Engineering Leader · CSPO/CSM**
+# Wang Bing
 
-18+ years of R&D and architectural leadership at **State Street Bank** and **Siemens Industrial Software**. I specialize in architecting high-availability, high-load distributed systems and enterprise-grade security platforms. Currently driving regional digital transformation and AI agent ecosystem construction at **Zhejiang University Jinhua Research Institute**.
-
----
-
-### What I Work On
-
-**High-Performance Distributed Systems**
-Expert in business abstraction and modeling for large-scale enterprise applications. Deep expertise in complex financial workflows and transaction processing. Proven success in microservices decomposition and performance tuning for mission-critical systems under strict compliance standards.
-
-**Cloud-Native & DevOps Excellence**
-Mastery of AWS/Azure ecosystems leveraging Docker, Kubernetes, and Terraform (IaC). I build observable platforms using Prometheus/Grafana and implement advanced CI/CD pipelines to ensure the resilient delivery of enterprise platforms.
-
-**Data Lakehouse & AI Engineering**
-Architected cloud-native Data Lakehouse platforms to eliminate data silos. I lead the infusion of GenAI and LLMs into engineering—deploying intelligent AIOps, RAG, and AI coding assistants to accelerate SDLC and optimize operational costs.
-
-**Enterprise Security (IAM/PAM)**
-Designed enterprise-grade Identity & Access Management and Privileged Access Management solutions. Built universal interfaces for account management across hybrid cloud environments, serving as the trusted source for both human and non-human entities.
-
-**Technical Leadership**
-10+ years leading cross-functional teams. Adept at translating business strategy into scalable technical architectures. Certified Scrum Product Owner/Master, integrating agile delivery with engineering excellence.
+Distributed systems, fintech infrastructure, enterprise security. 18 years building and running production systems at scale. Currently working on AI applications and digital transformation at Zhejiang University Jinhua Research Institute.
 
 ---
 
-### Career Highlights
+### Experience
 
-**Zhejiang University Jinhua Research Institute** `2026.01 – Present`
+**Jinhua Research Institute of Zhejiang University** · `2026.01 – Present`
 *Technical Manager*
-- Spearheading the strategic planning of regional digital transformation and IT innovation ecosystems.
-- Driving AI application deployment and agent ecosystem construction, focusing on intelligent decision engines.
-- Leading the integration of LLMs with industry-specific scenarios to build smart, autonomous analysis hubs.
+- Regional tech-innovation platform strategy; AI solution delivery in domestic IT environments for government and enterprise clients.
+- Built multimodal content-recognition platform, AI customs inspection robotic arms, DAS fiber-optic monitoring, and AI-assisted material characterization systems.
 
-**State Street Bank** `2014.12 – 2025.12`
+**State Street** · `2014.12 – 2025.12`
 *Assistant Vice President / Officer*
-- Led architecture and strategy for enterprise-wide security and identity management platforms.
-- Directed the modernization of core financial transaction systems and middleware infrastructure.
-- Established enterprise standards for observability, logging, and performance monitoring across global teams.
-- Managed the technical roadmap for global trading and risk management platforms.
+- Architecture ownership across eFX, OMS, DevOps, ML monitoring, IAM/PAM, and security infrastructure.
+- **Identity Governance (SailPoint IIQ):** centralized identity repo, automated JML lifecycle, single GUID per entity as the enterprise source of truth.
+- **PAM:** unified Non-Human Account lifecycle across upstream/downstream systems to reduce privilege drift.
+- **Observability:** cross-platform log/metric pipeline (Kafka, Elastic, Ansible) feeding BI dashboards.
+- **CI/CD:** Git → Jenkins → Artifactory pipeline; rebuilt legacy ESF frontend on Node.js + React.
+- **FX Trading:** re-architected on GTH/FpML; Barracuda OMS migration improved order routing.
 
-**Siemens Industrial Software** `2011.09 – 2014.12`
+**Siemens PLM Software** · `2011.09 – 2014.12`
 *Senior Software Engineer*
-- Contributed to the development and performance optimization of enterprise PLM (Product Lifecycle Management) solutions.
-- Engaged in full-cycle software development including requirements analysis, system design, and implementation.
+- Teamcenter 9.x–11.x (Java/C++): requirements through production support, performance tuning, localization with German HQ.
+
+**Insigma Technology (On-site at Cisco)** · `2009.09 – 2010.08`
+*Senior Software Engineer*
+- Webex conferencing platform development and maintenance.
+
+**Cognizant Technology Solutions** · `2007.04 – 2009.07`
+*Software Engineer*
+- Agile delivery for international clients (Thomson Reuters, Sears).
 
 ---
 
-### Education & Certifications
-- **M.Sc. in Information Technology**, Hong Kong University of Science and Technology
-- **B.S. in Software Engineering**, Zhejiang University of Technology
-- **Certified System Architect** (CSTPQ)
-- **CSPO / CSM** (Certified Scrum Product Owner / Scrum Master)
+### Education
+- M.Sc. IT — HKUST (GPA 3.72/4.0)
+- B.S. SE — ZJUT (Avg. 84.5/100)
+- Certified System Architect (CSTPQ) · CSPO / CSM
 
 ---
 
-### Core Skills
-- **Languages:** Expert in **Java**, **Python**, **Go**.
-- **Cloud & DevOps:** AWS/Azure, Docker, Kubernetes, Terraform, CI/CD, Prometheus, Grafana.
-- **Data & AI:** Snowflake, Databricks, Apache Spark, MLOps, LLM Engineering (RAG, Agents).
-- **Domains:** Quantitative Trading, Risk Control, Enterprise Security (IAM/PAM).
+### Tech Stack
+
+**Languages** — Java, Python, Go, TypeScript, Rust
+**Frameworks** — Spring Boot/Cloud, Kafka, React, Vue
+**Cloud & Infra** — AWS, Azure, Docker, K8s, Terraform, Prometheus, Grafana
+**Data & ML** — Snowflake, Databricks, Spark, PyTorch, Scikit-learn, MLOps
+**LLM** — RAG, LoRA/QLoRA, Vector DB, inference optimization
+**Security** — IAM/PAM, Zero Trust, NHA governance
 
 ---
 
-### Connect
-- 📧 **Email:** bingwang@outlook.com
-- 📍 **Location:** Hangzhou, Zhejiang, China
+bingwang@outlook.com · Hangzhou, China
 
 ---
-*Focused on transforming complex business challenges into scalable, resilient, and intelligent systems.*
+
+![contribution](contribution.svg)
